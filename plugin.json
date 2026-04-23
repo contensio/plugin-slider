@@ -1,0 +1,25 @@
+{
+    "name": "contensio/plugin-slider",
+    "label": "Slider",
+    "description": "Create image and content sliders. Multiple slides with title, description, image, CTA button. Autoplay, arrows, dots. Embed on any page via block type.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Slider\\SliderServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Slider\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": {
+        "placement": "tools",
+        "label": "Sliders",
+        "icon": "bi-images",
+        "route": "contensio-slider.index",
+        "permission": "plugins.configure"
+    },
+    "removable": true
+}
